@@ -9,7 +9,6 @@ import java.awt.BorderLayout;
 import java.awt.FlowLayout;
 import java.awt.Font;
 
-/** About screen: group number and members. Edit GROUP_NO and SECTION below. */
 public class AboutPanel extends JPanel {
     public static final String GROUP_NO = "2";
     public static final String SECTION = "3ITH";

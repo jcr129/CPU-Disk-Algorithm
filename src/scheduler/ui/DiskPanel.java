@@ -21,10 +21,6 @@ import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
 import java.awt.Insets;
 
-/**
- * Screen used by every disk scheduling module (input + output).
- * It only collects input and shows output; the scheduling itself is done by the DiskScheduler.
- */
 public class DiskPanel extends JPanel {
     public static final int MAX_REQUESTS = 50;
     public static final int MAX_DISK_SIZE = 10000;
@@ -140,7 +136,6 @@ public class DiskPanel extends JPanel {
         summary.setText(" ");
     }
 
-    /** Reads and checks the input, runs the algorithm, and shows the output. */
     private void runSimulation() {
         int size, head;
         int[] requests;

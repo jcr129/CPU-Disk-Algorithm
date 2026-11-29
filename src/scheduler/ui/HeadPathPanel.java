@@ -12,11 +12,6 @@ import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 import java.awt.Stroke;
 
-/**
- * Graph of the head's path.
- * X axis = cylinder number (0 to N-1), Y axis = order of service (goes down step by step).
- * The C-LOOK return jump is drawn as a dashed red line.
- */
 public class HeadPathPanel extends JPanel {
     private static final int LEFT = 40, RIGHT = 40, TOP = 40, ROW = 28;
 
@@ -49,7 +44,6 @@ public class HeadPathPanel extends JPanel {
         Graphics2D g2 = (Graphics2D) g;
         g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
 
-        // Cylinder axis at the top: ticks at 0, every 1/8 of the disk, and N-1.
         g2.setColor(Color.GRAY);
         g2.setFont(new Font("SansSerif", Font.PLAIN, 11));
         int axisY = TOP - 15;
@@ -64,7 +58,6 @@ public class HeadPathPanel extends JPanel {
         Stroke solid = new BasicStroke(2f);
         Stroke dashed = new BasicStroke(2f, BasicStroke.CAP_BUTT, BasicStroke.JOIN_MITER, 10f, new float[]{6f, 5f}, 0f);
 
-        // Lines between successive head positions.
         for (int i = 1; i < result.path.size(); i++) {
             int x1 = xOf(result.path.get(i - 1)), y1 = TOP + (i - 1) * ROW;
             int x2 = xOf(result.path.get(i)), y2 = TOP + i * ROW;
@@ -74,7 +67,6 @@ public class HeadPathPanel extends JPanel {
             g2.drawLine(x1, y1, x2, y2);
         }
 
-        // Points with their cylinder numbers.
         g2.setStroke(solid);
         g2.setFont(new Font("SansSerif", Font.BOLD, 12));
         for (int i = 0; i < result.path.size(); i++) {

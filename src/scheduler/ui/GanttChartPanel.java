@@ -12,7 +12,6 @@ import java.awt.Graphics;
 import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 
-/** Draws the Gantt chart on a time scale. Idle time is shown as a gray "Idle" bar. */
 public class GanttChartPanel extends JPanel {
     private static final int LEFT = 20, TOP = 15, BAR_HEIGHT = 40;
     private static final Color[] COLORS = {
@@ -61,20 +60,18 @@ public class GanttChartPanel extends JPanel {
             g2.setColor(Color.DARK_GRAY);
             g2.drawRect(x, TOP, w, BAR_HEIGHT);
 
-            // Label in the middle of the bar, only if it fits.
             String label = b.label();
             if (fm.stringWidth(label) < w - 2) {
                 g2.setColor(Color.BLACK);
                 g2.drawString(label, x + (w - fm.stringWidth(label)) / 2, TOP + BAR_HEIGHT / 2 + 5);
             }
 
-            // Time label under the start of each bar (skip if it would overlap the previous one).
             g2.setFont(new Font("SansSerif", Font.PLAIN, 12));
             if (x - lastTickX >= 18) {
                 g2.drawString(String.valueOf(b.start), x - 3, TOP + BAR_HEIGHT + 16);
                 lastTickX = x;
             }
-            // End time of the last bar.
+
             if (i == result.gantt.size() - 1) {
                 g2.drawString(String.valueOf(b.end), x + w - 3, TOP + BAR_HEIGHT + 16);
             }

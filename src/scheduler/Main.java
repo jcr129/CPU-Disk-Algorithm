@@ -23,10 +23,6 @@ import java.awt.Dimension;
 import java.awt.Font;
 import java.awt.GridLayout;
 
-/**
- * Main window and main menu. Integrates the four modules (Leader's part).
- * Each screen is a "card"; the menu buttons switch between cards.
- */
 public class Main {
     private final JFrame frame = new JFrame("CPU and Disk Scheduling Simulator - ICS26012");
     private final CardLayout cards = new CardLayout();

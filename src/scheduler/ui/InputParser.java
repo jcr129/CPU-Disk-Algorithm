@@ -1,10 +1,5 @@
 package scheduler.ui;
 
-/**
- * Reads numbers typed by the user and checks them.
- * Throws IllegalArgumentException with a clear message for the user
- * instead of crashing on empty, non-numeric, negative or out-of-range input.
- */
 public class InputParser {
 
     /** Reads one whole number between min and max. */
@@ -25,10 +20,6 @@ public class InputParser {
         return value;
     }
 
-    /**
-     * Reads a list of whole numbers separated by spaces or commas, e.g. "0 2 4" or "0, 2, 4".
-     * Every number must be between min and max.
-     */
     public static int[] parseList(String text, String fieldName, int min, int max) {
         String t = text.trim();
         if (t.isEmpty()) {

@@ -1,9 +1,5 @@
 package scheduler.cpu;
 
-/**
- * One bar of the Gantt chart: a process (or idle time) from start to end.
- * pid = -1 means the CPU is idle.
- */
 public class GanttBlock {
     public static final int IDLE = -1;
 

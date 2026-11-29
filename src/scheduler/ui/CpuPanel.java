@@ -23,10 +23,6 @@ import java.awt.Insets;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Screen used by every CPU scheduling module (input + output).
- * It only collects input and shows output; the scheduling itself is done by the CpuScheduler.
- */
 public class CpuPanel extends JPanel {
     public static final int MAX_PROCESSES = 20;
     public static final int MAX_TIME = 999;
@@ -144,7 +140,6 @@ public class CpuPanel extends JPanel {
         summary.setText(" ");
     }
 
-    /** Reads and checks the input, runs the algorithm, and shows the output. */
     private void runSimulation() {
         List<ProcessInfo> processes;
         try {
