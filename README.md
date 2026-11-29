@@ -1,13 +1,13 @@
-ICS26012 – Operating Systems | Section 3ITH | Group 2
+## ICS26012 – Operating Systems | Section 3ITH | Group 2
 
 Repository: https://github.com/jcr129/CPU-Disk-Algorithm
 
-| Member | Algorithm | Type | File |
+(Member, Algorithm, Type, File)
 
-| Anciro, Gwyneth Amber | Priority (Preemptive) | CPU – preemptive | `src/scheduler/cpu/PriorityPreemptiveScheduler.java` |
-| Sunga, Riley D. | Shortest Job First (SJF) | CPU – non-preemptive | `src/scheduler/cpu/SjfScheduler.java` |
-| Reyes, Joaquin Carlos | First-Come, First-Served (FCFS) | Disk | `src/scheduler/disk/FcfsDiskScheduler.java` |
-| Ferrer, Johann Sebastian | C-LOOK | Disk | `src/scheduler/disk/CLookScheduler.java` |
+(Anciro, Gwyneth Amber P., Priority (Preemptive), CPU – preemptive, `src/scheduler/cpu/PriorityPreemptiveScheduler.java`)
+(Sunga, Riley D., Shortest Job First (SJF), CPU – non-preemptive, `src/scheduler/cpu/SjfScheduler.java`)
+(Reyes, Joaquin Carlos D., First-Come, First-Served (FCFS), Disk, `src/scheduler/disk/FcfsDiskScheduler.java`)
+(Ferrer, Johann Sebastian P., C-LOOK, Disk, `src/scheduler/disk/CLookScheduler.java`)
 
 ## Requirements
 - Windows / Linux / macOS
