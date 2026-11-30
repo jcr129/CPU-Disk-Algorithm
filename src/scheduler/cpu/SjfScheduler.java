@@ -1,5 +1,7 @@
 package scheduler.cpu;
 
+// Owner: Riley D. Sunga
+
 import java.util.List;
 
 public class SjfScheduler implements CpuScheduler {
